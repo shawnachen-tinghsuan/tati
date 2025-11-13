@@ -1,0 +1,56 @@
+CWE-416(use after free): >-
+  \buse after free\b|\buser after free\b
+CWE-843(type confusion): >-
+  \btype confusion\b
+CWE-789(stack exhaustion): >-
+  \bout of memory\b
+CWE-119(memory safety): >-
+  \bmemory corruption\b|\bout of bounds\b|\bmemory access\b
+CWE-125(out of bounds read): >-
+  \bout of bounds read\b
+CWE-787(out of bounds write): >-
+  \bout of bounds write\b|\bout of bounds memory write\b
+CWE-200(exposure of sensitive information): >-
+  \binformation disclosure\b|\binformation leak\b
+CWE-120(classic buffer overflow): >-
+  \bbuffer overflow\b|\bbuffer overrun\b
+CWE-79(XSS): >-
+  \bcross site scripting\b|\bhtml injection\b|\burl spoofing\b
+CWE-190(integer overflow): >-
+  \binteger overflow\b
+CWE-191(integer underflow): >-
+  \binteger underflow\b
+CWE-124(buffer underflow): >-
+  \bbuffer underflow\b
+CWE-126(buffer over read): >-
+  \bmemory overread\b
+CWE-415(double free): >-
+  \bdouble free\b
+CWE-908(use of uninitialized resource): >-
+  \buninitialized memory\b
+CWE-20(improper input validation): >-
+  \burl_forgery\b
+CWE-121(stack overflow): >-
+  \bstack overflow\b|\bstack overrun\b|\bstack corruption\b|\bstack buffer overflow\b|\bstack based buffer overflow\b
+CWE-122(heap overflow): >-
+  \bheap overflow\b|\bheap corruption\b|\bheap buffer overflow\b|\bheap based buffer overflow\b
+CWE-22(path traversal): >-
+  \bpath traversal\b|\bmalformed path\b|\bdirectory traversal\b
+CWE-1336(template injection): >-
+  \btemplate injection\b
+CWE-77(command injection): >-
+  \bcommand injection\b
+CWE-476(null pointer dereference): >-
+  \bnull pointer dereference\b|\bnull dereference\b
+CWE-822(untrusted pointer dereference): >-
+  \buntrusted pointer dereference\b
+CWE-295(improper certificate validation): >-
+  \bspoofed certificate\b
+CWE-59(link following): >-
+  \bsandbox escape\b
+CWE-89(sql injection): >-
+  \bsql injection\b
+CWE-918(SSRF): >-
+  \bssrf\b|\bserver side request forgery\b
+CWE-352(CSRF): >-
+  \bcsrf\b|\bcross site request forgery\b

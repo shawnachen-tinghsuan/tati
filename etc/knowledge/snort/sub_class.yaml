@@ -1,0 +1,136 @@
+DNS: 
+  anomalous query: >- 
+    malware\s+cnc\b.*\bdns\s+quer(?:y|ies)\b
+  overflow: >- 
+    server\s+other\b.*\bdns\s+server\b.*\boverflow\b
+
+Malware:
+  miner: >- 
+    miner\b|\bbitcoin|\bcryptocurrency\b|mining\b|\bethereum\b
+  dropper: >- 
+    dropper\b
+  downloader: >-
+    downloader\b|\btrojandownloader\b
+  ransomware: >-
+    \bransomware\b
+  botnet: >-
+    bot\b|\bbotnet
+  worm: >-
+    worm\b
+  keylogger: >-
+    keylogger\b
+  adware: >-
+    \badware\b
+  spyware: >-
+    spy\b|spyware
+  trackware: >-
+    \btrackware\b
+  rogue: >-
+    \brogue\b|\broguesoftware\b
+  webshell: >-
+    \bwebshell\b
+  rootkit: >-
+    \brootkit\b
+  malicious_tool: >-
+    \bexploit kit\b|\btoolbars\b|tools
+  trojan: >-
+    \btrojan\b|rat\b
+  backdoor: >-
+    \bbackdoor\b
+Malicious_request:
+  domain: >-
+    \bdns\b
+  uri: >-
+    \buri\b
+  user_agent: >-
+    \buser agent\b
+Browser:
+  chrome: >-
+    \bchrome\b
+  firefox: >-
+    \bfirefox\b
+  ie: >-
+    \bie\b
+  webkit: >-
+    \bwebkit\b
+  plugins: >-
+    \bplugins\b
+File:
+  identify: >-
+    \bidentify\b
+  executable: >-
+    \bexecutable\b
+  java: >-
+    \bjava\b
+  multimedia: >-
+    \bmultimedia\b
+  office: >-
+    \boffice\b
+  pdf: >-
+    \bpdf\b
+  image: >-
+    \bimage\b
+  flash: >- 
+    \bflash\b
+Indicator:
+  compromise: >-
+    \bcompromise\b
+  obfuscation: >-
+    \bobfuscation\b
+  scan: >-
+    \bscan\b
+  shellcode: >-
+    \bshellcode\b
+OS:
+  unix: >-
+    \blinux\b|\bunix\b
+  mobile: >-
+    \bmobile\b
+  windows: >-
+    \bwindows\b
+Protocol:
+  dns: >-
+    \bdns\b
+  icmp: >-
+    \bicmp\b
+  imap: >-
+    \bimap\b
+  snmp: >-
+    \bsnmp\b
+  telnet: >-
+    \btelnet\b
+  voip: >-
+    \bvoip\b
+  scada: >-
+    \bscada\b
+  netbios: >-
+    \bnetbios\b
+  udp: >-
+    \budp\b
+Server:
+  webapp: >-
+    \bwebapp\b
+  apache: >-
+    \bapache\b
+  iis: >-
+    \biis\b
+  mail: >-
+    \bmail\b
+  mysql: >-
+    \bmysql\b
+  oracle: >-
+    \boracle\b
+  samba: >-
+    \bsamba\b
+Vulnerability:
+  remote_access: >-
+    \bremote access\b
+  seo_poisoning: >-
+    \bseo poisoning\b
+  OpenSSH: >-
+    \bOpenSSH\b
+Other:
+  policy: >-
+    \bpolicy\b
+  sql_injection: >-
+    \bsql\b

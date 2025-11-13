@@ -1,0 +1,22 @@
+command and scripting interpreter: >-
+  \bcommand execution\b|\bremote code execution\b|\barbitrary code execution\b
+exploitation for privilege escalation: >-
+  \bprivilege escalation\b|elevation of privilege\b
+compromised: >-
+  \boutbound connection\b|\bruntime detection\b
+DoS: >-
+  \bdenial of service\b|\bdos\b
+exploitation for credential access: >-
+  \baccess\b
+brute force: >-
+  \bbrute force\b
+injection: >-
+  \binjection\b
+c2: >-
+  \bc2\b|\bcommand and control\b|\bcommand control\b|\binbound connection\b|\bclient request\b
+flood: >-
+  \bflood\b
+bypass: >-
+  \bbypass\b
+traversal: >-
+  \btraversal\b

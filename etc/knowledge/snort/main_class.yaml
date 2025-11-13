@@ -1,0 +1,22 @@
+DNS: >-
+  malware\s+cnc\b.*\bdns\s+quer(?:y|ies)\b|server\s+other\b.*\bdns\s+server\b
+Malware: >-
+  exploit kit|malware cnc|malware other|malware backdoor|malware tools|pua other|pua adware|nasoc rule malware|nasoc rule cnc|pua toolbars
+Malicious_request: >-
+  app detect|blacklist|nasoc rule blacklist
+Browser: >-
+  browser chrome|browser firefox|browser ie|browser plugins|browser webkit|browser other
+File: >-
+  file executable|file other|file flash|file image|file multimedia|file identify|file pdf|file office|file java
+Indicator: >-
+  indicator obfuscation|indicator compromise|indicator scan|indicator shellcode
+OS: >-
+  os linux|os other|os windows|os mobile|os solaris
+Protocol: >-
+  network flood|protocol icmp|protocol scada|protocol voip|protocol other|netbios|protocol dns|protocol telnet
+Server: >-
+  server apache|server webapp|server other|server mail|server oracle|nasoc rule server other|server mssql|server mysql|server samba|server iis|nasoc rule server other
+Vulnerability: >-
+  nasoc rule seo|nasoc rule common|nasoc rule openssh
+Other: >-
+  policy other|sql|policy social

@@ -1,0 +1,17 @@
+special_characters: >-
+  \n|\r|\'|\$|\(|\)|\[|\]|\{|\}|\,|\:|\;|\+|\=|\*|\_|\@|\#|\!|\?|\>|\&|\||\%|\^|\~|\`|\"|\\|\-|\/
+
+version: >-
+  \bver\d+(?:\.\d+)*\b|\bv\d+(?:\.\d+)*\b|v(?:\.\d+)+\b|\b\d+(?:\.\d+)+\b|\b\d+(?:\.\d+)+\w+\b|\d+\s
+
+prefix: >-
+  ^exploit kit|^malware backdoor|^malware cnc|^malware other|^malware tools|^pua adware|^pua toolbars|^pua other|^malware|^app detect|^blacklist|^browser chrome|^browser firefox|^browser ie|^browser other|^browser plugins|^browser webkit|^file executable|^file flash|^file identify|^file image|^file java|^file multimedia|^file office|^file other|^file pdf|^indicator compromise|^indicator obfuscation|^indicator scan|^indicator shellcode|^os linux|^os mobile|^os other|^os windows|^os solaris|^protocol dns|^protocol icmp|^protocol imap|^protocol snmp|^protocol telnet|^protocol voip|^protocol scada|^netbios|^network flood|^protocol other|^server apache|^server iis|^server mail|^server mssql|^server mysql|^server oracle|^server other|^server samba|^server webapp|^policy other|^policy social|^sql
+
+ann_removal_strings: >-
+  \([\u4e00-\u9fff]+\)|\(\d+(?:\.\d+)+-\d+(?:\.\d+)+\)|\(CVE-\d{4}-\d{4,7}\)|\(MySQL/pma.php\)
+
+non_asoc_special_characters: >-
+  \(MJIB-ANA.+\)|\s+|，|「|」|:|：','\[|\]|。|〔|〕|國內|TEXTBOOK漂書|貴公司|貴單位|\(重覆工單\)|之|（不限使用對象）|\w+\.edu\.tw|會計室網站|影印機|網路印表機
+
+non_asoc_removal_before_strings: >-
+  \d+\.\d+\.\d+\.\d+|教育局|教育雲|輔導團|圖書館|發展處|事務處|教育部|教育處|系統|系|等|國小|小學|國中|中學|高中|大學|EMBA|院|中心|學程|所|用戶|項問題|個漏洞|轄管|家商|學校|屬|計畫|個IP網站|精密運動控制實驗室|期間

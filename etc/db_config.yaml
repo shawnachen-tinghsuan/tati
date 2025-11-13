@@ -1,0 +1,21 @@
+# User:
+#   username: research
+#   password: graduate?GoGo
+
+# Connect:
+#   type: mysql
+#   connector: pymysql
+#   server: 140.117.72.175
+#   db: research
+#   port: 3306
+
+# User:
+#   username: cc
+#   password: ji3cp4su3zz
+
+# Connect:
+#   type: mysql
+#   connector: pymysql
+#   server: localhost
+#   db: tacert
+#   port: 3306

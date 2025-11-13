@@ -1,0 +1,22 @@
+DNS: >-
+   non\s+asoc\s+vulnerability\s+other.*\bdns\b
+Malware: >-
+  non asoc exploit kit|non asoc malware cnc|non asoc malware other|non asoc malware backdoor|non asoc malware tools|non asoc pua other|non asoc pua adware|non asoc nasoc rule malware|non asoc nasoc rule cnc|non asoc pua toolbars
+Malicious_request: >-
+  non asoc app detect|non asoc blacklist|non asoc nasoc rule blacklist
+Browser: >-
+  non asoc browser chrome|non asoc browser firefox|non asoc browser ie|non asoc browser plugins|non asoc browser webkit|non asoc browser other
+File: >-
+  non asoc file executable|non asoc file other|non asoc file flash|non asoc file image|non asoc file multimedia|non asoc file identify|non asoc file pdf|non asoc file office|non asoc file java
+Indicator: >-
+  non asoc indicator obfuscation|non asoc indicator compromise|non asoc indicator scan|non asoc indicator shellcode
+OS: >-
+  non asoc os linux|non asoc os other|non asoc os windows|non asoc os mobile|non asoc os solaris
+Protocol: >-
+  non asoc network flood|non asoc protocol icmp|non asoc protocol scada|non asoc protocol voip|non asoc protocol other|non asoc netbios|non asoc protocol dns|non asoc protocol telnet
+Server: >-
+  non asoc server apache|non asoc server webapp|non asoc server other|non asoc server mail|non asoc server oracle|non asoc nasoc rule server other|non asoc server mssql|non asoc server mysql|non asoc server samba|non asoc server iis|non asoc nasoc rule server other
+Vulnerability: >-
+  non asoc vulnerability other|non asoc vulnerability web|non asoc vulnerability cve|non asoc vulnerability openssh
+Other: >-
+  non asoc policy other|non asoc sql|non asoc policy social

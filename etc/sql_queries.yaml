@@ -1,0 +1,146 @@
+# For TATI application
+clean_rule_name_int_announce: |
+  UPDATE announce
+  SET rulename = REGEXP_REPLACE(rulename, '^[a-zA-Z0-9._]+:\\s*', '')
+  WHERE rulename LIKE '%:%';
+
+clean_rule_name_ewa_announce: |
+  UPDATE EWAannounce
+  SET rulename = REGEXP_REPLACE(rulename, '^[a-zA-Z0-9._]+:\\s*', '')
+  WHERE rulename LIKE '%:%';
+
+fetch_all_rules: |
+  SELECT id, ruleName, annSource 
+  FROM allrules
+
+fetch_announce_rules: |
+  SELECT rulename, annSource
+  FROM announce
+
+  UNION ALL
+
+  SELECT rulename, announceSource AS annSource
+  FROM EWAannounce;
+
+fetch_announce: |
+  SELECT date, annid AS id, annSource, rulename, publishGist, eventtype
+  FROM announce
+
+  UNION ALL
+
+  SELECT publishdate AS date, ewaid AS id, announceSource AS annSource, rulename, gist AS publishGist, eventtype
+  FROM EWAannounce;
+
+fetch_publish_gist: |
+  SELECT publishGist, publishExplain, annSource
+  FROM announce
+
+  UNION ALL
+
+  SELECT gist AS publishGist, statement AS publishExplain, announceSource AS annSource
+  FROM EWAannounce;
+
+fetch_non_asoc: |
+  SELECT date, publishGist
+  FROM announce
+  WHERE annSource != 98 AND annSource != 57
+
+  UNION ALL
+
+  SELECT publishdate AS date, gist AS publishGist
+  FROM EWAannounce
+  WHERE (announceSource IS NULL OR (announceSource != 98 AND announceSource != 57));
+
+fetch_snot_rules: |
+  SELECT rule_id, rule_name, rule_explanation, tactic, technique
+  FROM snort_rules
+
+fetch_fortinet_rules: |
+  SELECT rule_id, rule_name, rule_desc, impact_data, recommend_act, create_src, update_src, severity_num
+  FROM fortinet_rules
+
+fetch_cve_asset_view: |
+  SELECT cve_id, vector_string, base_score, epss, product 
+  FROM cve_asset_view
+
+fetch_clustered_cache: |
+  SELECT rule_name, main_category, sub_category, label, malware_type, malware_medium, weakness, technique, rule_id 
+  FROM clustered_cache
+
+fetch_snort_rule_cve: |
+  SELECT rule_id, cve_id 
+  FROM snort_rule_cve
+
+fetch_fortinet_rule_cve: |
+  SELECT rule_id, cve_id 
+  FROM fortinet_rule_cve
+
+fetch_all_cve_ids: |
+  SELECT cve_id
+  FROM cve_data
+
+update_epss: |
+  UPDATE cve_data
+  SET epss = :epss
+  WHERE cve_id = :cve_id
+
+insert_all_rules: |
+  INSERT INTO allrules (ruleName, annSource)
+  VALUES (:rule_name, :source)
+
+# For Crawler
+fetch_asset_ids: |
+  SELECT asset_id
+  FROM assets
+
+insert_cve: |
+  INSERT INTO cve_data (cve_id, cve_desc, vector_string, base_score, epss)
+  VALUES (:cve_id, :cve_desc, :vector_string, :base_score, :epss)
+
+insert_cwe: |
+  INSERT INTO cve_cwe (cve_id, cwe_id)
+  VALUES (:cve_id, :cwe_id)
+
+insert_asset: |
+  INSERT INTO assets (asset_id, vendor, product)
+  VALUES (:asset_id, :vendor, :product)
+
+insert_cve_asset: |
+  INSERT INTO cve_asset (cve_id, asset_id)
+  VALUES (:cve_id, :asset_id)
+
+# For Snort crawler
+fetch_snort_rule_ids: |
+  SELECT rule_id
+  FROM snort_rules
+
+insert_snort_rule: |
+  INSERT INTO snort_rules (rule_id, rule_name, rule_explanation, tactic, technique)
+  VALUES (:rule_id, :rule_name, :rule_explanation, :tactic, :technique)
+
+insert_snort_rule_cve: |
+  INSERT INTO snort_rule_cve (rule_id, cve_id)
+  VALUES (:rule_id, :cve_id)
+
+update_snort_rule: |
+  UPDATE snort_rules
+  SET rule_explanation = :rule_explanation, tactic = :tactic, technique = :technique
+  WHERE rule_id = :rule_id
+
+# For Fortinet crawler
+fetch_fortinet_rule_ids: |
+  SELECT rule_id
+  FROM fortinet_rules
+
+insert_fortinet_rule: |
+  INSERT INTO fortinet_rules (rule_id, rule_name, rule_desc, impact_data, recommend_act, create_src, update_src, severity_num)
+  VALUES (:rule_id, :rule_name, :rule_desc, :impact_data, :recommend_act, :create_src, :update_src, :severity_num)
+
+insert_fortinet_rule_cve: |
+  INSERT INTO fortinet_rule_cve (rule_id, cve_id)
+  VALUES (:rule_id, :cve_id)
+
+update_fortinet_rule: |
+  UPDATE fortinet_rules
+  SET rule_desc = :rule_desc, impact_data = :impact_data, recommend_act = :recommend_act, create_src = :create_src, update_src = :update_src, severity_num = :severity_num
+  WHERE rule_id = :rule_id

@@ -1,0 +1,929 @@
+﻿SUSPICIOUS-CONNECTION INFORMATION_DEVICE:
+- 資訊設備可疑連線警訊通知
+VULNERABILITY-HIGH RISK:
+- )存在高風險漏洞請盡速修補
+- 主機存在高風險漏洞
+VULNERABILITY-SQL INJECTION:
+- 存在資料庫注入攻擊（SQLInjection）漏洞
+- 網站網頁程式存在資料庫注入攻擊(SQLInjection)漏洞
+- 網頁程式存在資料庫注入攻擊(SQLInjection)漏洞
+- 網頁程式疑似存在資料庫注入攻擊(SQLInjection)漏洞
+- 存在資料庫注入攻擊(SQLInjection)漏洞
+- 網站存在資料庫注入攻擊(SQLInjection)漏洞
+VULNERABILITY-INFOS泄露:
+- 存在資訊洩漏漏洞
+WEBSITE-FRAUD ATTACK:
+- 網站疑似遭到仿冒請盡速確認
+VULNERABILITY-OTHER UNVALIDATED_REDIRECTS_AND_FORWARDS:
+- 疑似存在未驗證的URL轉址（UnvalidatedRedirectsandForwards）漏
+- 疑似存在未驗證的URL轉址（UnvalidatedRedirectsandForwards）漏洞
+ATTACK-OTHER Outbound Attack Detected:
+- 主機進行對外攻擊
+INFODEV-RELAY STATION:
+- 資訊設備成為中繼站
+SENSITIVE-DATA-LEAK POTENTIAL:
+- 疑似存在敏感資訊洩漏
+MALICIOUS-ACTIVITY INFORMATION-DEVICE:
+- 資訊設備遭惡意利用
+SPAM-OUTBOUND:
+- 疑似對外散布垃圾郵件
+- 發現對外散布垃圾郵件
+ATTACK-RESPONSES Compromised Website Exploit Attempt:
+- 疑似遭利用嘗試對外進行攻擊(compromisedwebsite)
+VULNERABILITY-OTHER MALICIOUS SEARCH QUERY:
+- 網站的搜尋功能遭惡意利用
+VULNERABILITY-SHAREPOINT SERVER MAJOR漏洞:
+- 使用SharePointServer疑似存在重大漏洞
+VULNERABILITY-REMOTE CMD_EXEC:
+- 存在遠端命令執行漏洞
+WEB-MALWARE Malicious Web Page Detected:
+- 平台存在惡意網頁程式
+INTRUSION-IOT HACKING ATTEMPT:
+- IP物聯網設備疑似遭駭客組織利用警訊通知
+MALWARE-WEB Attacker File Injection:
+- 網頁遭植入惡意檔案
+SPAM-OTHER SUSPECTED OUTBOUND EMAIL:
+- .疑似對外發送spam郵件
+MALWARE-CNC WannaCry connection attempt to known malware sinkhole domain:
+- 主機疑似進行惡意程式連線(INDICATOR-COMPROMISEDNSrequestforknownmalwaresinkholedomainiuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com-WannaCry)
+REMOTE-ACCESS Microsoft RDP Connection Brute Force:
+- remote_accessMS.RDP.Connection.Brute.Force
+VULNERABILITY-OTHER OPEN_PORT:
+- 通訊埠(541)公開於網路中可能存在資安疑慮
+- 通訊埠(25)公開於網路中可能存在資安疑慮
+VULNERABILITY-WEAK PASSWORDS:
+- 存在弱密碼(WeakPasswords)
+- 存在弱密碼（WeakPasswords）漏洞
+- 網站存在弱密碼(WeakPasswords)問題
+VULNERABILITY-VMWARE ESXI HIGH RISK:
+- 使用VmwareESXi疑似存在高危風險漏洞
+- IPVmwareESXi產品疑似存在高風險漏洞
+INDICATOR-SCAN SSH BRUTEFORCE LOGIN ATTEMPT:
+- 主機嘗試密碼暴力破解(INDICATOR-SCANSSHbruteforceloginattempt-outbound_1)
+VULNERABILITY-XSS DOM-BASED:
+- 疑似存在基於DOM的XSS（DOM-basedCross-SiteScripting）漏洞
+- 存在基於DOM的XSS（DOM-basedCross-SiteScripting）漏洞
+CREDENTIALS-LEAK EMAIL:
+- 信箱帳號密碼外洩事件通知
+- 信箱帳號密碼疑似外洩事件通知
+PHISHING-SITE CHINA:
+- 疑似大陸釣魚網站情形
+EXPLOIT-XSS REFLECTED:
+- 疑似存在反射型跨站腳本攻擊（ReflectedCross-SiteScripting）漏洞
+MALWARE-BACKDOOR DNS request for open LocalXpose reverse proxy backdoor domain ANY.loclx.io:
+- 主機疑似進行惡意程式連線(MALWARE-BACKDOORDNSrequestforopenLocalXposereverseproxybackdoordomainANY.loclx.io)
+SUSPICIOUS-ACTIVITY LOGIN ATTEMPT:
+- 疑似對外嘗試登入行為
+VULNERABILITY-XOOPS INSTALLER EXPOSED:
+- XOOPS安裝介面暴露公用網路中有遭利用疑慮
+VULNERABILITY-WINDOWS SMB REMOTE CODE EXECUTION ATTEMPT:
+- 主機進行提升權限攻擊(OS-WINDOWSMicrosoftWindowsSMBremotecodeexecutionattempt)
+ATTACK-HTTP Web Server Compromise:
+- 網站遭不明駭客駭侵恐致生資安事件並衝擊實體安全維護
+VULNERABILITY-IVANTI HIGH-RISK:
+- 使用Ivanti設備疑似存在高風險漏洞
+MALWARE-OTHER CMD SHELL DOWNLOAD ATTEMPT:
+- 主機進行惡意程式連線(MALWARE-OTHERPhp.Webshell.CmdShelldownloadattempt)
+SUSPICIOUS CONNECTIONS MIDDLEMAN DETECTION:
+- IP疑似連線中繼站可疑連線警訊通知
+MALWARE-BACKDOOR BO_CLIENT_TRAFFIC_DETECT:
+- 主機進行惡意程式連線(BO_CLIENT_TRAFFIC_DETECT)
+VULNERABILITY-OTHER LOGIC FLAWS:
+- 存在邏輯漏洞（LogicFlaws）漏洞
+MALWARE-DNS DNCAT DNSTUNNELING DETECTED:
+- 主機疑似進行惡意程式連線(MALWARE-TOOLSdnscatdnstunnelingdetected)
+EXPLOIT-CODE_EXECUTION HACKER HEx INJECTION:
+- 遭駭客HEx駭侵並在網站中多個頁面植入文字恐有衍生危安虞
+MALWARE-BOT Suspected Zombie Infection:
+- 疑似遭受殭屍(Bot)惡意程式感染
+MALWARE-SENDMAIL SUSPECTED-SPAM:
+- 疑似設備對外發送垃圾郵件
+VULNERABILITY-OTHER UNKNOWN:
+- )
+VULNERABILITY-IPNAKIVO HIGH RISK:
+- IPNakivo產品疑似存在高風險漏洞
+MALWARE-OTHER AMPHETAMINE_ADVERTISEMENT_COMPROMISE:
+- 遭不明駭客駭侵並植入國外販售安非他酮藥物廣告恐有衍生危安虞
+VULNERABILITY-WEAK_PASSWORD ZD-2024-00350:
+- 存在弱密碼漏洞(ZD-2024-00350)
+VULNERABILITY-OTHER OPEN_RESOLVERS:
+- 疑似對外公開提供名稱遞迴解析(recursivenameresolution)服務(openresolvers)
+VULNERABILITY-MICROSOFT CVE-2021-26855:
+- 資訊設備MicrosoftExchangeServer疑似存在CVE-2021-26855資安漏洞建請盡快對此事件進行處置
+SUSPICIOUS-ACTIVITY FILE-UPLOAD:
+- 疑似遭駭客入侵上傳檔案
+VULNERABILITY-WEB-MISC Path Traversal in Novell NetBasic Scripting Server:
+- web_app3Novell.NetBasic.Scripting.Server.Path.Traversal
+VULNERABILITY-OTHER Adobe Acrobat Reader JPEG2000 Tile Memory Corruption Attempt:
+- 主機進行提升權限攻擊(FILE-IMAGEAdobeAcrobatReaderJPEG2000tilememorycorruptionattempt)
+SUSPICIOUS-FILE PDF_OPEN:
+- 疑似開啟可疑文件檔(.pdf)
+VULNERABILITY-OTHER WEAK_PRODUCT:
+- 疑似使用存在弱點的資訊產品
+VULNERABILITY-COMMAND INJECTION:
+- 存在指令注入攻擊（CommandInjection）漏洞
+MALWARE-OTHER CONNECTION:
+- 主機進行惡意程式連線(MALWARE-OTHERTrackwarerelevantknowledgeruntimedetection)
+VULNERABILITY-APACHE ACTIVE_MQ CVE-2023-46604 CODE EXECUTION:
+- apacheApache.ActiveMQ.CVE-2023-46604.Code.Execution
+VULNERABILITY-OTHER POTENTIAL RISK:
+- 外部資產存有潛在安全風險請儘速確認並進行修補
+- 存在潛在資安風險請儘速確認
+INFORMATION_DISCLOSURE APACHE_DIAGNOSTIC_INTERFACE_EXPOSED:
+- 內部主機資訊洩漏(NASOC-RuleApacheDiagnosticInterfaceExposed)
+MALWARE-TROJAN Suspected Infection:
+- 疑似感染特洛伊病毒
+WEB-ATTACKS XSS ATTEMPT:
+- 主機嘗試XSS攻擊(SERVER-WEBAPPcross-sitescriptingattemptviaformdataattempt)
+POTENTIAL-PORTSCAN ATTEMPT:
+- 疑似遭利用對外進行探測
+VULNERABILITY-CITRIX NETSCALER HIGH RISK:
+- 使用Citrix/NetScaler資訊設備存在高風險漏洞請盡速修補
+CREDENTIAL-EXPOSURE A-ISACADFS:
+- A-ISACADFS帳號密碼外洩事件通知
+MISC-HTTP Headers Overlong Connection:
+- web_miscHTTP.Header.Connection.Overlong
+WEB-MISC Malicious Web Shell Access:
+- Issue23243508Maliciouswebshellathxxps//mail.takming.edu[.tw/owa/auth/RedirSuiteServerProxy.aspx
+VULNERABILITY-WEBSITE FAKE AUTHORITY:
+- 網站疑似遭不當偽造利用
+UNAFFECTED-MALICIOUS ACTIVITY HACKING ATTACK:
+- 網站遭不明駭客駭侵恐致生資安事件衝擊實體安全維護
+SUSPICIOUS-ACTIVITY OUTBOUND ATTACK:
+- 疑似對外進行攻擊
+DOS-ICMP BlackNurse Flood:
+- 疑似對外BlackNurse.ICMP.Type.3.Code.3.Flood.DoS
+VULNERABILITY-SERVER SONICWALL HIGH RISK:
+- 使用SonicWall資訊設備存在高風險漏洞請盡速修補
+MALWARE-OTHER Suspected Outbound Malicious Email:
+- 疑似對外發出惡意郵件
+VULNERABILITY-SQL INJECTION WEAK PASSWORD:
+- 網站存在資料庫注入攻擊(SQLInjection)與弱密碼漏洞
+MALWARE-CNC Trojan Zeusv3 DGADNS query detected:
+- 主機疑似進行惡意程式連線(MALWARE-CNCWin.Trojan.Zeusv3DGADNSquerydetected)
+VULNERABILITY-WEB-APP_FILE_UPLOAD:
+- 網站未限制檔案上傳頁面存取權限並被植入廣告頁面
+VULNERABILITY-WEBAPP SERVER-WEBAPP cross-site scripting attempt via form data attempt:
+- 主機進行提升權限攻擊(SERVER-WEBAPPcross-sitescriptingattemptviaformdataattempt)
+SQL_INJECTION ATTEMPT:
+- 主機嘗試SQL-Injection攻擊(SQLuseofsleepfunctioninHTTPheader-likelySQLinjectionattempt)
+VULNERABILITY-FORTINET MAJOR RISK:
+- IP使用Fortinet產品疑似存在重大風險漏洞
+APT-OTHER INCIDENT:
+- 資訊設備疑似遭受APT組織利用
+SPAM-EMAIL SPAM:
+- 濫發電子郵件(Spamalert)
+VULNERABILITY-OTHER WEAKNESS ATTACK:
+- 疑似遭受弱點攻擊
+VULNERABILITY-DLINK NAS:
+- 網段發現存在友訊公司(D-Link)網路儲存設備漏洞
+- 網段發現友訊公司(D-Link)網路儲存設備存在漏洞
+WEB-ATTACK HACKER_COMPROMISE:
+- 網站遭駭客攻擊要況
+VULNERABILITY-WEAKPASSWORDS:
+- 存在弱密碼(WeakPasswords)漏洞
+- 使用弱密碼(WeakPasswords)漏洞
+MALWARE-OUTLOOK Suspicious Malicious Email Sending:
+- 疑似對外發送惡意郵件
+BRUTEFORCE-ATTACK Suspected External:
+- 疑似對外進行BruteForce攻擊
+WEB-MISC Malicious Code Injection:
+- 網站遭駭客植入一句話木馬及內網穿透工具
+WEB-ATTACKS Malicious Website Compromise:
+- 遭不明駭客駭侵並植入國外販售汽車保險網站
+VULNERABILITY-INFLUXDB UNPROTECTED ACCESS:
+- InfluxDB未受保護可能遭駭客存取
+VULNERABILITY-REMOTE CODE EXECUTION:
+- 存在遠端命令執行(RemoteCodeExecution)漏洞
+VULNERABILITY-PHP CVE-2024-4577:
+- 存在PHPCVE潛在風險(NASOC-RuleSERVER-OTHERPHPCGICVE-2024-4577Vulnerabilities)
+SERVER-WEBAPP Jenkins CLI Help Arbitrary File Read Attempt:
+- 主機進行網頁攻擊(SERVER-WEBAPPJenkinsCLIhelparbitraryfilereadattempt)
+MALWARE-OTHER潜在恶意广告插入:
+- 遭不明駭客駭侵並植入國外販售藥物廣告文字與連結恐衍生危安顧慮
+PUA-OTHER BITCOIN MINING OUTBOUND CONNECTION ATTEMPT:
+- 主機疑似進行挖礦程式連線(PUA-OTHERBitcoinoutboundrequestattempt)
+WEB-ATTACK SUSPECTED:
+- 網頁疑似遭駭
+VULNERABILITY-DOS:
+- 存在阻斷服務（DoS）漏洞
+VULNERABILITY-FTP ANONYMOUS LOGIN DETECTED:
+- 弱點-FTP設備疑似可使用匿名(弱密碼)登入(NASOC-RuleINDICATOR-SCANFTPloginbyweakpasswordoranonymous)
+CREDENTIAL-OTHER VPN CREDENTIAL LEAK:
+- VPN帳密疑似外洩
+EXPLOIT-SQLI SQLMAP SCAN:
+- sqlmap.Scanner
+EXPLOIT-TELECOM CHINESE HACKER VOIP FRAUD:
+- 中國駭客入侵網路電話節費器市內電話遭詐騙集團盜打
+WEB-ATTACK Suspected Hacking Attempt:
+- 網站疑似遭駭客入侵
+EXPLOIT-MALWARE Malicious advertisement injection:
+- 遭不明駭客駭侵並植入國外販售藥物廣告文字與連結
+MALWARE-CNC Possible host infection - excessive DNS queries for .ru:
+- 主機疑似進行惡意程式連線(MALWARE-CNCPossiblehostinfection-excessiveDNSqueriesfor.ru)
+VULNERABILITY-APPLICATIONS SPRING BOOT ACTUATOR UNAUTHORIZED ACCESS:
+- applications3Spring.Boot.Actuator.Unauthorized.Access
+PUA-OTHER XMRig Cryptocurrency Mining Pool Connection Attempt:
+- 主機疑似進行挖礦程式連線(PUA-OTHERXMRigcryptocurrencyminingpoolconnectionattempt)
+MALWARE-COINMINER Download of CoinMiner Related Program:
+- 資訊設備下載挖擴相關程式(CoinMiner)
+INDICATOR-SCAN SSH BRUTE FORCE LOGIN ATTEMPT:
+- 主機嘗試密碼暴力破解(INDICATOR-SCANSSHbruteforceloginattempt)
+VULNERABILITY-OTHER LOGIN BY DEFAULT PASSWORD:
+- )OTHERloginbydefaultpassword
+APPLICATION-OTHER SQLMAP SCANNER:
+- applications3sqlmap.Scanner
+SUSPICIOUS-CONNECTION EXTERNAL:
+- 疑似對外有異常連線行為
+MALWARE-BOTNET ZOMBIE INFECTED DEVICE:
+- 資訊設備疑似遭受殭屍(Bot)惡意程式感染
+MALWARE-EC EMAIL RANSOMWARE ATTEMPT:
+- 電子郵件帳號疑似遭駭客濫用發送勒索恐嚇電郵
+VULNERABILITY-PORT OPEN DANGEROUS:
+- 疑似存在開放危險連接埠(DiscoveredDangerousOpeningPort)漏洞
+EXPLOIT-PHISHING PHISHING_EMAIL_SENT:
+- 疑似被利用來發送釣魚郵件
+INFORMATION_DISCLOSURE WEB:
+- 網頁發現資訊洩漏
+- 網站發現資訊洩漏
+VULNERABILITY-SQLI SQL Injection Risk:
+- 具SQLInjection風險漏洞
+INTRUSION-SSH EXFILTRATION:
+- 資訊設備遭入侵攻擊SSH資訊外洩
+VULNERABILITY-DATABASE UNPROTECTED ACCESS:
+- 資料庫未受保護可能遭駭客存取
+VULNERABILITY-SCADA Schneider Electric IGSS Integer Underflow Attempt:
+- 主機進行提升權限攻擊(PROTOCOL-SCADASchneiderElectricIGSSintegerunderflowattempt)
+VULNERABILITY-TELNET REMOTE LOGIN EXPOSURE:
+- 網路電話設備開啟遠端登入服務(telnet)可能容易遭受駭客攻擊通知
+VULNERABILITY-PATH TRAVERSAL DETECTION:
+- Generic.Path.Traversal.Detection
+SUSPECT-ATTACK SQL INJECTION ATTEMPT:
+- 主機嘗試SQL-Injection攻擊(SQL1=1-possiblesqlinjectionattempt)
+WEB-APPLICATIONS SQL Injection Attempt:
+- HTTP.URI.SQL.Injection
+VULNERABILITY-OTHER KNOWN_VULNERABLE_COMPONENT:
+- 存在使用已知含漏洞元件（UsingKnownVulnerableComponents）漏洞
+- 疑似存在使用已知含漏洞元件（UsingKnownVulnerableComponents）漏洞
+WEB-ATTACK Phishing Page Injection:
+- '[網站疑似被植入釣魚網頁'
+VULNERABILITY-OTHER SECURITY_VULNERABILITY:
+- 資訊設備存在安全漏洞
+VULNERABILITY-SYMANTEC WEB GATEWAY EXPLOIT:
+- 疑似遭受SymantecWebGateway漏洞攻擊
+ACCESS-UNAUTHORIZED OLLAMAAI MODEL NETWORK ACCESS:
+- OllamaAI模型網路存取(NASOC-RuleNetworkAccessforOllamaAIModelService)
+BOTNET ZOMBIE NODE IDENTIFICATION:
+- 設備疑似遭植入Bot程式成為殭屍網路成員
+VULNERABILITY-GRAFANA UNPROTECTED ACCESS:
+- Grafana頁面未受保護可能遭駭客存取
+WEB-ATTACK Malicious Web Shell Detected:
+- 資訊設備疑似遭放置maliciouswebshell
+SPAM-SUSPECTED OUTBOUND:
+- 疑似對外發送垃圾信
+VULNERABILITY-OTHER TENDA_WIRELESS_ROUTER_IOT_DEVICE:
+- )TendaWirelessRouter1ChineseBrandIoTDevices
+PROPRIETARY-OTHER ATTACK BRUTEFORCE:
+- 教職員信箱登入平台疑似遭駭客入侵
+VULNERABILITY-CVE QNAPNAS:
+- 存在CVE潛在風險(QNAPNAS)
+VULNERABILITY-CGI COMMAND INJECTION:
+- 網站存在指令注入攻擊(CommandInjection)漏洞
+VULNERABILITY-WORDPRESS HTTP Path Traversal:
+- WordPress.HTTP.Path.Traversal
+MALWARE-PHISHING OUTBOUND:
+- 疑似對外發送釣魚郵件
+VULNERABILITY-OTHER SUSPECTED:
+- 疑似存弱點
+VULNERABILITY-XSS STORED:
+- 存在預存式跨站腳本攻擊（StoredCross-SiteScripting）
+- 存在預存式跨站腳本攻擊（StoredCross-SiteScripting）漏洞
+MALWARE-BOTNET ZOMBIE ATTACK:
+- 疑似遭受殭屍(Bot)惡意程式感染對外攻擊
+VULNERABILITY-JAVA APACHE LOG4J REMOTE CODE EXECUTION:
+- Apache.Log4j.Error.Log.Remote.Code.Execution
+- apacheApache.Log4j.Error.Log.Remote.Code.Execution
+VULNERABILITY-FTP BRUTEFORCE:
+- 檔案伺服器(FTP)疑遭帳密破解駭侵請調查自身伺服器是否遭駭
+VULNERABILITY-FREEPBX HIGH RISK:
+- 使用FreePBX資訊設備存在高風險漏洞請盡速修補
+VULNERABILITY-SQL ERROR LEAK:
+- 網頁疑似SQL錯誤訊息洩漏
+SOCIAL-ENGINEERING E-MAIL SENDER:
+- 電子郵件帳號發送社交工程信件
+MALWARE-PHISHING PHISHING-PDF:
+- 網站疑似遭駭客植入大量的網路釣魚PDF檔
+PHISHING-OTHER Phishing Website Deployment:
+- IP遭建置釣魚網站
+MALWARE-OTHER PHP.WEBSHELL.ALPHA OUTBOUND CONNECTION ATTEMPT:
+- 主機進行惡意程式連線(MALWARE-OTHERPhp.Webshell.Alphaoutboundconnectionattempt)
+MALWARE-CNC Win.Trojan.Azorult outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Azorultoutboundconnection)
+MALWARE-OTHER Suspected ad injection on website:
+- 網站疑似遭植入廣告連結
+WEB-ATTACK HACKER INJECTION:
+- 網站遭不明駭客駭侵並植入販售汽車保險廣告網頁恐衍生相關危安顧慮
+MALWARE-CNC Win.Backdoor.DarkKomet variant outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Backdoor.DarkKometvariantoutboundconnection)
+VULNERABILITY-OTHER WEAKNESS DETECTED:
+- 疑似存在弱點
+VULNERABILITY-IOT XIAOMI ROUTER ADMIN PANEL:
+- )XiaomiWirelessRouterAdminPanelChineseBrandIoTDevices
+PROBE-SSH Potential SSH Scan:
+- 疑似遭受PotentialSSHScan
+MALWARE-WEB-MALICIOUSเว็บไซต์:
+- 網站疑似存有惡意程式
+BRUTE-FORCE MYSQL LOGIN:
+- databaseMySQL.Login.Brute.Force
+POTENTIAL-THREAT EDR ATTACK:
+- EDR潛在威脅攻擊/攻擊探勘(EDRTEST)
+SUSPICIOUS-CONNECTIONS 学研网络设备:
+- 學研網路資訊設備可疑連線警訊通知
+INTRUSION-HACKER UNKNOWN HACKER GROUP:
+- 不明駭客組織駭侵
+MALWARE-SPAM Suspected Outbound Spam Email:
+- 疑似對外發送spam郵件
+EXPLOIT-XSS:
+- 存在XSS跨網站指令碼漏洞
+MALWARE-W32 MORTO WORM:
+- 疑似存在有W32.Morto蠕蟲
+PHISHING SITE POTENTIAL:
+- 疑似遭利用成為釣魚網站
+VULNERABILITY-OTHER UNVALIDATED_REDIRECTS:
+- 存在未驗證的URL轉址（UnvalidatedRedirectsandForwards）漏洞
+EXPLOIT-WIN32 FILE-OFFICE Microsoft Office DLL Load Exploit Attempt:
+- 主機進行提升權限攻擊(FILE-OFFICEMicrosoftOfficemfplat.dlldll-loadexploitattempt)
+VULNERABILITY-OTHER HIKVISION DAHUA IoT DEVICES:
+- 弱點-大陸廠牌資通訊產品(NASOC-RuleHikvision、DahuaIPCameraChinaBrandIoTDevices)
+SECURITY-SERVER-WEBAPP Cisco Smart Licensing Utility Default Credential Authentication Attempt:
+- 主機進行提升權限攻擊(SERVER-WEBAPPCiscoSmartLicensingUtilitydefaultcredentialauthenticationattempt)
+VULNERABILITY-CMS INFORMATION_DISCLOSURE:
+- (CMS)內容疑似遭駭客洩漏資訊
+MALWARE-CNC Torpig Bot Sinkhole Server DNS Lookup:
+- 主機疑似進行惡意程式連線MALWARE-CNCTorpigbotsinkholeserverDNSlookup
+ATTACK-OTHER WEBSITE-HACK:
+- 網站遭不明駭客駭侵恐致生資安事件及衍生實體安全維護危安顧慮
+WEB-ATTACK Search Result Abuse:
+- 網站的搜尋結果遭惡意利用
+VULNERABILITY-SSL CERTIFICATE EXPIRED:
+- 使用的SSL數位憑證已逾期
+- 使用SSL數位憑證已逾期
+WEB-ATTACKS HTTP Header Proxy Namespace Conflict Redirection:
+- web_serverHTTP.Header.Proxy.Namespace.Conflict.Redirection
+POTENTIAL-MALWARE EDR THREAT DETECTION:
+- EDR潛在威脅攻擊/攻擊探勘(EDRTestPleaseIgnore)
+WEB-ATTACK Substitution Ads:
+- 網站遭置換廣告頁面
+VULNERABILITY-OTHER IPSonicWall重大風險漏洞:
+- IPSonicWall產品疑似存在重大風險漏洞
+SERVER-WEBAPP Atlassian Confluence Hardcoded Credentials Use Attempt:
+- 主機進行網頁攻擊(SERVER-WEBAPPAtlassianConfluencehardcodedcredentialsuseattempt)
+VULNERABILITY-OTHER OTHER_VULNERABILITY:
+- 存在其他（Other）漏洞
+BOTNET MEMBER INFECTED:
+- 疑遭植入Bot程式成為殭屍網路成員
+MALWARE-SUSPECTED Malicious File Detected:
+- 疑似存在惡意檔案
+BOTNET-DCRAT ATTACK SUSPECTED:
+- 疑似對外進行DCRat.Botnet攻擊
+BOTNET-ZOMBIE INFECTED:
+- 資訊設備遭受殭屍電腦入侵警訊通知
+VULNERABILITY-PRIVACY DATA_EXPOSURE:
+- 網站疑似存在個人資料外洩風險
+PUA-OTHER BITCOIN MINING STRATUM REQUEST ATTEMPT:
+- 主機疑似進行挖礦程式連線(PUA-OTHERBitcoinMiningsubscribeStratumprotocolclientrequestattempt)
+VULNERABILITY-WINDOWS API-MS-WIN-APPMODEL-RUNTIME DLL LOAD EXPLOIT ATTEMPT:
+- 主機進行提升權限攻擊(OS-WINDOWSMicrosoftWindowsapi-ms-win-appmodel-runtimedll-loadexploitattempt)
+VULNERABILITY-OTHER VULNERABLEISAKMP:
+- 設備疑似存在弱點(VulnerableISAKMP)
+VULNERABILITY-OTHER OPENREDIRECT:
+- 網站存在OpenRedirect漏洞
+VULNERABILITY-IOT TOTOLINK N300RT1:
+- )TOTOLINKN300RT1ChineseBrandIoTDevices
+VULNERABILITY-NOVELL ZENWORKS DESKTOP MANAGEMENT TFTPD BUFFER OVERFLOW:
+- Novell.ZENworks.Desktop.Management.TFTPD.Buffer.Overflow
+- file_transferNovell.ZENworks.Desktop.Management.TFTPD.Buffer.Overflow
+VULNERABILITY-PHP URI Code Injection:
+- web_serverPHP.URI.Code.Injection
+VULNERABILITY-REMOTE EXECUTION:
+- 存在遠端命令執行（RemoteCodeExecution）漏洞
+MALWARE-BACKDOOR Radmin 3.0 Initial Connection Detection:
+- 主機進行惡意程式連線(MALWARE-BACKDOORradmin3.0runtimedetection-initialconnection)
+VULNERABILITY-CODEEXECUTION:
+- 存在程式碼執行（CodeExecution）漏洞
+MALWARE-CNC Win.Trojan.VShell variant outbound connection attempt:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.VShellvariantoutboundconnectionattempt)
+WEB-ATTACK SUSPICIOUS MALICIOUS CODE:
+- 網站遭駭客植入一句話木馬指令
+VULNERABILITY-PAPERCUT HIGH-RISK:
+- 使用PaperCut資訊設備存在高風險漏洞請盡速修補
+VULNERABILITY-IOT TOTOLINK A2004 NS1:
+- )TOTOLINKA2004NS1ChineseBrandIoTDevices
+VULNERABILITY-WEBAPP VMware Workspace ONE Access Server Side Template Injection Attempt:
+- 主機進行提升權限攻擊(SERVER-WEBAPPVMwareWorkspaceONEAccessserversidetemplateinjectionattempt)
+ILLEGAL-SOFTWARE USAGE:
+- 疑似遭使用非法軟體
+INFORMATION_LEAKAGE-OTHER:
+- 貴機關網站存在資訊洩漏風險網址：www.gaps.請下載事件附檔查看佐證資料
+VULNERABILITY-OPENSSH CVE-2024-6387:
+- 存在OpenSSH高風險安全漏洞(CVE-2024-6387)
+MALWARE-MOBILE MarketScoreSpyware感染:
+- 遭受MarketScoreSpyware感染
+POLICY-OTHER MALICIOUS_CONNECTION_ATTEMPT:
+- 主機進行惡意程式連線(POLICY-OTHERMinIORESTAPIinformationdisclosureattempt)
+MALWARE-CNC Win.Trojan.QUADAGENT outbound DNS tunnel:
+- 主機疑似進行惡意程式連線(MALWARE-CNCWin.Trojan.QUADAGENToutboundDNStunnel)
+INTRUSION-HACKING WEB SERVER COMPROMISE:
+- 網站遭不明駭客駭侵恐致生資安事件
+MALWARE-OTHER Malicious File Injection:
+- 網站遭植入惡意檔案
+VULNERABILITY-OTHER REMOTE ACCESS:
+- 網路電話設備預設開啟遠端登入潛在容易遭受駭客攻擊通知
+VULNERABILITY-JITSI MEET EXPOSED:
+- JitsiMeet頁面暴露於外網且無進行權限控管
+SERVER-WEBAPP Cisco ASA directory traversal attempt:
+- 主機進行網頁攻擊(SERVER-WEBAPPCiscoASAdirectorytraversalattempt)
+SUSPICIOUS-CONNECTION DETECTION:
+- 資訊設備疑似可疑連線警訊通知
+VULNERABILITY-IVANTI重大風險漏洞:
+- 使用Ivanti產品存在重大風險漏洞
+VULNERABILITY-OTHER CHINESE IOT DEVICES:
+- 大陸廠牌資通訊產品(NASOC-RuleHikvision、DahuaIPCameraChinaBrandIoTDevices)
+PHISHING-WEBSITE Suspected Phishing Page Injection:
+- 網站疑似遭植入釣魚網頁
+SERVER-WEBAPP PHP CGI Command Execution Attempt:
+- 主機進行提升權限攻擊(SERVER-WEBAPPPHPPHP-CGIcommandexecutionattempt)
+CREDENTIALS-LEAK ACCOUNT PASSWORD:
+- 帳號密碼外洩事件通知
+- 帳號密碼疑似洩露通知
+WEB-APPLICATIONS Malicious Ad Injection:
+- 網站遭植入廣告文字或連結
+VULNERABILITY-CISCO HIGH RISK:
+- 使用Cisco資訊設備存在高風險漏洞請盡速修補
+INTRUSION-HOST OUTBOUND ATTACK:
+- 主機遭入侵並進行對外攻擊行為
+SERVER-WEBAPP Blueimp jQuery File Upload Arbitrary PHP File Upload Attempt:
+- 主機進行網頁攻擊(SERVER-WEBAPPBlueimpjQueryFileUploadarbitraryPHPfileuploadattempt)
+VULNERABILITY-OTHER PORT 22 OPEN:
+- 通訊埠(22)公開於網路中可能存在資安疑慮
+VULNERABILITY-OTHER GEOFISION_CAMERA_OPEN_INTERFACE:
+- IP使用Geovision廠牌監視器相關設備管理介面公開於網際網路且疑似存在高風險弱點
+SERVER-WEBAPP PulseSecure SSL VPN Version Check Attempt:
+- 主機疑似資訊洩漏(SERVER-WEBAPPPulseSecureSSLVPNversioncheckattempt)
+VULNERABILITY-ACCESS CONTROL BROKEN:
+- 存在存取控制缺陷（BrokenAccessControl）漏洞
+BRUTEFORCE-FTP Login Attempt:
+- file_transferFTP.Login.Brute.Force
+VULNERABILITY-IDOR INSECURE DIRECT OBJECT REFERENCE:
+- 存在不安全的直接存取物件（InsecureDirectObjectReferences,IDOR）漏洞
+- 疑似存在不安全的直接存取物件（InsecureDirectObjectReferences,IDOR）漏洞
+MALWARE-RANSOMWARE ESXIARGS:
+- VMwareESXiservers疑似遭ESXiArgs勒索軟體入侵
+SQL-INJECTION ATTACK DETECTION:
+- 主機嘗試SQL-Injection攻擊(SQLgenericsqlwithcommentsinjectionattempt-GETparameter)
+VULNERABILITY-OTHER ILLEGAL SOFTWARE USAGE:
+- 疑似使用非法軟體
+WEB-ATTACK Suspicious Ad Injection:
+- 網頁遭駭侵置入壯陽藥廣告
+BACKDOOR-REMOTE CMD SHELL:
+- backdoorRemote.CMD.Shell
+WEB-MALWARE BACKDOOR ATTACK:
+- 網站遭相同駭客植入網頁型後門木馬恐淪為攻擊關鍵基礎設施及公務機關中繼站衍生資安危機
+MALWARE-ATTACK OUTBOUND CONNECTION:
+- 疑似對外進行惡意連線攻擊
+VULNERABILITY-WEB-APPLICATION WordPress HTTP Path Traversal:
+- web_app3WordPress.HTTP.Path.Traversal
+MALWARE-OTHER Unix.Trojan.OnimikiredirectedclientDNSrequest:
+- 主機疑似進行惡意程式連線(MALWARE-OTHERUnix.Trojan.OnimikiredirectedclientDNSrequest)
+VULNERABILITY-OTHER WEAKNESS:
+- 弱點
+MALWARE-CNC Windows Trojan Ramnit Variant Outbound Detected:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Ramnitvariantoutbounddetected)
+VULNERABILITY-WEBSERVER UNRESTRICTED FILE UPLOAD:
+- 網站未限制檔案上傳頁面存取權限
+VULNERABILITY-PHP PHPINFO_DISCLOSURE:
+- 網站疑似具有phpinfo資訊外洩漏洞
+VULNERABILITY-ELASTICSEARCH UNSECURED ACCESS:
+- 轄下Elasticsearch未受保護可能遭駭客存取
+VULNERABILITY-WEB ArbitraryFileUpload:
+- 網站存在任意檔案上傳(ArbitraryFileUpload)漏洞
+VULNERABILITY-OTHER ATTACK:
+- 資訊設備正利用漏洞進行攻擊
+MALWARE-WEB ATTACK Malicious Software Spread:
+- 網頁發現正在傳播惡意程式
+VULNERABILITY-OTHER ARBITRARY FILE DOWNLOAD:
+- 存在任意檔案下載（ArbitraryFileDownload）漏洞
+- 存在任意檔案下載(ArbitraryFileDownload)漏洞
+DOS-DDOS ATTACK:
+- 遭受外部DDOS攻擊
+- 疑似對外發進行ddos攻擊
+VULNERABILITY-INFORMATIONLEAKAGE VULNERABILITY-BROKENACCESSCONTROL:
+- 存在資訊洩漏（InformationLeakage）及存取控制缺陷（BrokenAccessControl）漏洞
+MALICIOUS-REMOTE ACCESS MS.RDP.Connection.Brute.Force:
+- 疑似對外進行惡意MS.RDP.Connection.Brute.Force連線行為
+SERVER-OTHER OPENSSL TLSV1.2 LARGE HEARTBEAT RESPONSE POSSIBLE SSL HEARTBLEED ATTEMPT:
+- 主機疑似資訊洩漏(SERVER-OTHEROpenSSLTLSv1.2largeheartbeatresponse-possiblesslheartbleedattempt)
+VULNERABILITY-LOCAL FILE INCLUSION:
+- 存在本地檔案引入（LocalFileInclusion,LFI）漏洞
+CNC-ZOMBIE-NETWORK:
+- 資訊設備疑似為殭屍網路C&C伺服器
+VULNERABILITY-TELNET DEFAULT CREDENTIALS:
+- Telnet.Default.Credentials
+VULNERABILITY-OTHER ARBITRARY FILE UPLOAD:
+- 任意檔案上傳（ArbitraryFileUpload）漏洞
+- 存在任意檔案上傳（ArbitraryFileUpload）漏洞
+- 存在任意檔案上傳(ArbitraryFileUpload)漏洞
+SERVER-WEBAPP MVPOWERDVR SHELL ARBITRARY COMMAND EXECUTION ATTEMPT:
+- 主機進行提升權限攻擊(SERVER-WEBAPPMVPowerDVRShellarbitrarycommandexecutionattempt)
+VULNERABILITY-DNS DNS Open Resolver:
+- 資訊設備疑似存在DNSOpenResolver弱點
+BACKDOOR-OTHER Single Command Trojan обнаружен:
+- 資訊設備發現存在一句話木馬後門程式
+VULNERABILITY-CVE POTENTIAL RISK:
+- 存在CVE潛在風險
+SERVER-OTHER Cisco IOS Group Prime memory disclosure exfiltration attempt:
+- 主機疑似資訊洩漏(SERVER-OTHERCiscoIOSGroup-Primememorydisclosureexfiltrationattempt)
+MALWARE-CNC Win.Worm.Brontok Outbound Connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Worm.Brontokuser-agentoutboundconnection)
+MALWARE-CNC Win.Trojan.Zeroaccess.variant.outbound.connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Zeroaccessvariantoutboundconnection)
+VULNERABILITY-ASUS ROUTER:
+- 網段發現華碩(ASUS)路由器設備存在漏洞
+SERVER-WEBAPP JBossJMXInvokerServlet Access Attempt:
+- 主機進行提升權限攻擊(SERVER-WEBAPPJBossJMXInvokerServletaccessattempt)
+SPAM-OTHER Spam Emails from Organization:
+- )spamemailsfromyourorganization.
+VULNERABILITY-ROUTER TP-Link China Brand Router:
+- 中國廠牌路由器產品(NASOC-RuleTP-linkChinaBrandRouter)
+VULNERABILITY-CMD INJECTION 4IPNET:
+- 4ipnet資訊設備疑似存在命令注入漏洞
+SUSPICIOUS-MALICIOUS CONNECTIVITY RELAY:
+- IP連線惡意中繼站可疑連線行為警訊通知
+VULNERABILITY-PORT OPEN 5060:
+- 通訊埠(5060)公開於網路中可能存在資安疑慮
+MALWARE-OTHER RANSOMWARE EMAIL:
+- 音視訊處理實驗室電子郵件帳號疑似遭駭客濫用發送勒索恐嚇電郵
+PHISHING-WEBSITE:
+- 釣魚網站通報
+SCAN-OTHER External Port Scanning:
+- 資訊設備疑似對外進行掃描刺探攻擊行為
+VULNERABILITY-APPLICATIONS CCTV DVR Vendors Remote Code Execution:
+- applications3Multiple.CCTV.DVR.Vendors.Remote.Code.Execution
+MITIGATION-ASSESSMENT:
+- 評估採取相關緩解措施
+VULNERABILITY-OTHER MULTIPLE_VULNERABILITIES:
+- 多種弱點漏洞
+WEB-MISC SQL Injection Attempt:
+- web_miscHTTP.URI.SQL.Injection
+PUA-OTHER Cryptocurrency Miner Outbound Connection Attempt:
+- 主機疑似進行挖礦程式連線(PUA-OTHERCryptocurrencyMineroutboundconnectionattempt)
+MALWARE-CNC Ganiw Backdoor Outbound Connection:
+- 主機進行惡意程式連線(MALWARE-CNCLinux.Backdoor.Ganiwvariantoutboundconnection)
+VULNERABILITY-FTP UNPROTECTED ACCESS:
+- ftp伺服器未受保護可能遭駭客存取
+EXPLOIT-SEOPoisoning ATTACK:
+- 網站遭受SEOPoisoning攻擊請管理者儘速確認並採取適當管控措施
+HACKING-IOT SUSPICIOUS ACTIVITY:
+- 物聯網設備疑似遭駭客組織利用警訊通知
+MALWARE-BOTNET Butterfly/MariposaBot Infection:
+- 遭受Butterfly/MariposaBot惡意程式感染
+VULNERABILITY-APPLICATIONS PATH TRAVERSAL DETECTION:
+- applications3Generic.Path.Traversal.Detection
+VULNERABILITY-IVANTI HIGH RISK:
+- 使用Ivanti資訊設備存在高風險漏洞請盡速修補
+- )使用Ivanti設備存在高風險漏洞
+MALWARE-CNC NETFILTER ROOTKIT DOWNLOAD ATTEMPT:
+- 主機進行惡意程式連線(MALWARE-CNCNetfilterrootkitdownloadattempt)
+MALWARE-CNC WIN.TROJAN.AGENT VARIANT OUTBOUND CONNECTION:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Agentvariantoutboundconnection)
+EXPLOIT-MALWARE ifactoryx MALICIOUS WEBPAGE:
+- 遭駭客組織ifactoryx植入惡意網頁
+MALWARE-CNCT DSDI REQUEST IN CGI:
+- 主機進行惡意程式連線(MALWARE-CNCTDSSutra-requestin.cgi)
+MALWARE-CNC Win.Trojan.Palevo outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Palevooutboundconnection)
+VULNERABILITY-MONGODB UNPROTECTED ACCESS:
+- 網頁MongoDB未受保護可能遭駭客存取
+MALICIOUS-ACTIVITY WEB:
+- 網站被用於惡意活動
+ATTACK-OUTBOUND SUSPECTED:
+- 疑似對外發起攻擊
+- 疑似對外攻擊
+PHISHING-URL HXXPS://WWW.DT.NTUST.EDU/KCFINDER/UPLOAD/FILES/AMAZONNTUST.HTML:
+- Issue14718281phishingattackathxxps//www.dt.ntust.edu[.tw/kcfinder/upload/files/amazonntust.html
+SERVER-WEBAPP /etc/passwd file access attempt:
+- 疑似存在有主機資訊洩漏(SERVER-WEBAPP/etc/passwdfileaccessattempt)
+- 主機疑似資訊洩漏(SERVER-WEBAPP/etc/passwdfileaccessattempt)
+CREDENTIALS-LEAK ACCOUNT_PASSWORD_EXPOSED:
+- )帳號密碼外洩事件通知
+WEB-MISC iFactoryX HACK:
+- 網站遭駭客ifactoryx駭侵並置入惡意網頁fx.html
+WEB-MISC TAHUNDEPANNIKAH HACK:
+- 網站遭駭客TAHUNDEPANNIKAH駭侵並置入惡意網頁
+VULNERABILITY-MICROSOFT MICROSOFT_EXCHANGE_SERVER_EXPLOIT:
+- 資訊設備MicrosoftExchangeServer疑似存在資安漏洞建請盡快對此事件進行處置
+VULNERABILITY-CISCO MAIL_GATEWAY:
+- 使用Cisco郵件安全閘道產品疑似存在漏洞
+VULNERABILITY-SQL INJECTION VULNERABILITY-STORED CROSS-SITE SCRIPTING:
+- 疑似存在資料庫注入攻擊(SQLInjection)、預存式跨站腳本攻擊（StoredCross-SiteScripting）漏洞
+VULNERABILITY-SHELLSHOCK ATTACK:
+- 疑似遭受BASHShellShock攻擊
+SPAM-OTHER SUSPICIOUS OUTBOUND:
+- 疑似對外發送spam
+VULNERABILITY-OS ELASTICSEARCH UNPROTECTED ACCESS:
+- Elasticsearch未受保護可能遭駭客存取
+MALWARE-CNC Win.Trojan.BONDUPDATER outbound DNS tunnel:
+- 主機疑似進行惡意程式連線(MALWARE-CNCWin.Trojan.BONDUPDATERoutboundDNStunnel)
+VULNERABILITY-WEAK_PASSWORD:
+- 網站疑似存在弱密碼
+SUSPICIOUS-ACTIVITY PORT SCAN:
+- 疑似遭利用對外進行探[測
+VULNERABILITY-OPENSSL DTLS FRAGMENT BUFFER OVERFLOW:
+- applications3OpenSSL.DTLS.Fragment.Buffer.Overflow
+VULNERABILITY-XSS REFLECTED:
+- 網頁程式疑似存在反射型跨站腳本攻擊（ReflectedCross-SiteScripting）漏洞
+- 存在反射型跨站腳本攻擊（ReflectedCross-SiteScripting）漏洞
+- 網頁程式存在反射型跨站腳本攻擊（ReflectedCross-SiteScripting）漏洞
+VULNERABILITY-OTHER PATCH_REQUIRED:
+- 弱點請盡速修補
+LOCAL-ATTACK EDR POTENTIAL THREAT:
+- EDR潛在威脅攻擊/攻擊探勘(TEST_Please_Ignore)
+BACKDOOR-LAPDOGSORB Network Compromise:
+- 使用連網設備疑似被植入LapDogsORB網路後門程式
+VULNERABILITY-SQL INJECTION ERROR MESSAGE LEAK:
+- 國際永續發展專班網頁疑似SQL錯誤訊息洩漏
+SUSPICIOUS-CONNECTIONS OUTBOUND:
+- 疑似對外有惡意連線行為
+PHISHING WEBSITES DETECTED:
+- 網站疑似遭植入釣魚網站連結
+VULNERABILITY-SSL OpenSSL DTLS Fragment Buffer Overflow:
+- OpenSSL.DTLS.Fragment.Buffer.Overflow
+VULNERABILITY-SSL Mozilla NSS SSLv2 Buffer Overflow:
+- 使用MozillaNSSSSLv2伺服器存在緩衝區溢位漏洞請盡速修補
+WEB-MISC Unauthorised Access - Drug Sale Page Injection:
+- 網站遭不明駭客駭侵並植入販售國外多種不明藥物網頁恐衍生危安顧慮
+MALWARE-CNC BitCoin Miner Connection:
+- 主機疑似進行挖礦程式連線(MALWARE-CNCBitCoinMinerIPquery)
+VULNERABILITY-SQL INJECTION POSSIBLE SQL INJECTION ATTEMPT:
+- 外部主機嘗試SQL-Injection攻擊(SQL1=1-possiblesqlinjectionattempt)
+VULNERABILITY-OTHER:
+- 疑似存在其他（Other）漏洞
+VULNERABILITY-SONICWALL HIGH RISK:
+- 單位IP使用SonicWall設備疑似存在高危風險漏洞
+SERVER-OTHER RDP BRUTEFORCE ATTEMPT OUTBOUND:
+- 主機嘗試密碼暴力破解(SERVER-OTHERRemoteDesktopProtocolbruteforceattempt-outbound)
+SOCIAL-ENGINEERING PHISHING EMAIL NOTIFICATION:
+- 社交工程釣魚郵件通知
+- 師資社交工程釣魚郵件通知
+EXPLOIT-OTHER Web Shell Injection:
+- 疑似遭駭客入侵植入一句話木馬情形
+MALWARE-INFECTION SUSPECTED:
+- 使用資訊設備疑似遭受惡意程式入侵
+MALWARE-QAKBOT Infection Detected:
+- 疑似感染Qakbot惡意程式建請盡快對此事件進行處置
+MALWARE-CNC PHP.Webshell.MARIJUANA inbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCPhp.Webshell.MARIJUANAinboundconnection)
+SERVER-WEBAPP ETC_PASSWD_FILE_ACCESS_ATTEMPT:
+- 主機資訊洩漏(SERVER-WEBAPP/etc/passwdfileaccessattempt)
+MALWARE-OTHER Win.Trojan.Nemucod Variant Outbound Connection:
+- 主機進行惡意程式連線(MALWARE-OTHERWin.Trojan.Nemucodvariantoutboundconnection)
+VULNERABILITY-FORTINET STACK BUFFER OVERFLOW:
+- applications3Fortinet.Single.Sign.On.Hello.Message.Stack.Buffer.Overflow
+ET POLICY Crypto Mining Pool DNS Request:
+- 主機疑似進行挖礦程式ETPOLICYDNSrequestforMonerominingpool
+WEB-SERVER PHPUNIT REMOTE CODE EXECUTION:
+- web_serverPHPUnit.Eval-stdin.PHP.Remote.Code.Execution
+BACKDOOR-OTHER Detection of Backdoor Program:
+- 資訊設備發現存在後門程式
+PHISHING-URL Suspected Phishing Webpage:
+- 疑似連結釣魚網頁
+ILLEGAL-SOFTWARE USAGE DETECTED:
+- 資訊設備疑似使用非法軟體
+VULNERABILITY-APPLICATIONS HTTP.Proxy.Connect.Buffer.Overflow:
+- applications2HTTP.Proxy.Connect.Buffer.Overflow
+VULNERABILITY-WEAK PASSWORD ZD-2024-00387:
+- 存在弱密碼漏洞(ZD-2024-00387)
+MALICIOUS-SH SSH Brute Force Attempt:
+- 疑似對外進行惡意ssh連線行為
+VULNERABILITY-IOT TOTOLINK-N150RA1:
+- )TOTOLINKN150RA1ChineseBrandIoTDevices
+MALICIOUS-COMMUNICATION EMAIL-SPAM:
+- 疑似對外散播垃圾郵件
+VULNERABILITY-WIRELESS KINXNET ROUTER:
+- 單位使用金智洋科技無線分享器存在高風險漏洞
+VULNERABILITY-ACCESS UNPROTECTED LOG:
+- log未受保護可能遭駭客存取
+MALWARE-CNC WIN.TROJAN.AMADEYBOTNET OUTBOUND CONNECTION:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Amadeybotnetoutboundconnection)
+VULNERABILITY-MICROSOFT EXCHANGE:
+- 使用微軟Exchange郵件伺服器疑似為漏洞影響版本
+MALWARE-BACKDOOR RADMIN 3.0 RUNTIME DETECTION LOGIN & REMOTE CONTROL:
+- 主機進行惡意程式連線(MALWARE-BACKDOORradmin3.0runtimedetection-login&remotecontrol)
+ACCESS-DENIED EXTERNAL:
+- 外部大量存取被拒
+ATTACK-BRUTEFORCE:
+- 資訊設備疑似對外進行BruteForce攻擊
+MALWARE INFECTION SUSPECTED:
+- 疑似遭感染
+EXPLOIT-WEBSERVER SQL Injection Redirect:
+- 網站遭不明駭客駭侵並設定跳轉色情網站連結恐衍生相關危安顧慮
+VULNERABILITY-DLINK CVE-2014-100005:
+- 使用網段發現D-Link網路路由設備存在漏洞(CVE-2014-100005)
+CNC-MAIL-ABUSE RANSOMWARE:
+- 聖功女中電子郵件帳號疑似遭駭客濫用發送勒索恐嚇電郵
+VULNERABILITY-INFORMATIONLEAKAGE:
+- 存在資訊洩漏（InformationLeakage）漏洞
+VULNERABILITY-FORTINET BACKDOOR CREATION:
+- IPFortinet產品疑似遭入侵並建立符號連結後門
+SERVER-OTHER F5 BIG-IP TLS Session Ticket Implementation Uninitialized Memory Disclosure Attempt:
+- 主機疑似資訊洩漏(SERVER-OTHERF5BIG-IPTLSsessionticketimplementationuninitializedmemorydisclosureattempt)
+VULNERABILITY-SSRF SERVER-SIDE REQUEST FORGERY:
+- 存在Server-SideRequestForgery（SSRF）漏洞
+MALWARE-CNC Unix Trojan Chalubo outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCUnix.Trojan.Chalubooutboundconnection)
+WEB-ATTACK WEBPAGE TAMPERING:
+- 網頁遭駭置換
+MALICIOUS-HTTP WEB_SERVER.URI.Requests:
+- web_serverMalicious.HTTP.URI.Requests
+VULNERABILITY-WEBSITE CSRFI POSTXSS:
+- 二手書交流平台網頁存在資安弱點漏洞(結合CSRFIssue+POSTXSS)
+SCAN-PORTS OTHER Port scan detected:
+- 外部主機進行通訊埠掃描(NASOC-RuleINDICATOR-SCANPortscandetected)
+SUSPICIOUS-COMMAND Longjiang Wireless Monitoring NVR Abnormal Traffic Detection:
+- 我國使用中國製主機設備長江無線監控NVR主機設備異常流量連線IP
+VULNERABILITY-OTHER EXPIRED_CERTIFICATE:
+- 網站憑證過期
+VULNERABILITY-IVANTI VPN:
+- 使用IvantiVPN產品疑似存在漏洞
+VULNERABILITY-OTHER SUSPECTED_EXTERNAL_LIBRARY:
+- 疑似引用存在風險外部套件
+VULNERABILITY-BASH REMOTE CODE EXECUTION:
+- Bash.Function.Definitions.Remote.Code.Execution
+VULNERABILITY-PHP CGICVE-2024-4577:
+- 存在PHPCGICVE-2024-4577Vulnerabilities
+- 疑似存在PHPCGICVE-2024-4577Vulnerabilities漏洞
+VULNERABILITY-WEBSERVER HTTP.Content-Length.Integer.Overflow:
+- web_serverHTTP.Content-Length.Integer.Overflow
+FILE_TRANSFER HP.UX.FTP Server Directory Listing:
+- file_transferHP.UX.FTP.Server.Directory.Listing
+VULNERABILITY-OTHER ADFS CREDENTIALS LEAK:
+- 主機存在ADFS帳號密碼疑似外洩問題
+MALWARE-CNC Torkpig Bot Sinkhole Server DNS Lookup:
+- 主機疑似進行惡意程式連線(MALWARE-CNCTorpigbotsinkholeserverDNSlookup)
+VULNERABILITY-OTHER EXPLOIT:
+- 存在資安漏洞
+VULNERABILITY-WEB UNPROTECTED_LOG_ACCESS:
+- 網頁log未受保護可能遭駭客存取
+VULNERABILITY-WEB-LOGICFLAW:
+- 網站網頁程式存在邏輯漏洞(LogicFlaws)
+VULNERABILITY-XSS REFLECTED, VULNERABILITY-OTHER INFORMATION LEAKAGE:
+- 存在反射型跨站腳本攻擊（ReflectedCross-SiteScripting）漏洞與資訊洩漏（InformationLeakage）漏洞
+INFORMATION-TECHNOLOGY ALERT CONNECTIVITY:
+- 資訊設備中繼站連線警訊通知
+WEB-MISC Management Interface Exposed:
+- 網頁管理介面公開於網際網路
+PUA-OTHER CPU Miner Connection Attempt:
+- 主機疑似進行挖礦程式連線(PUA-OTHERCPUMiner-Multicryptocurrencyminingpoolconnectionattempt)
+VULNERABILITY-SQL INJECTION, VULNERABILITY-REMOTE CODE EXECUTION, VULNERABILITY-XSS DOM:
+- 網頁程式疑似存在資料庫注入攻擊(SQLInjection)、遠端命令執行（RemoteCodeExecution）、基於DOM的XSS（DOM-basedCross-SiteScripting）漏洞
+VULNERABILITY-FTP ANONYMOUS LOGIN:
+- 資訊設備FTP疑似可使用匿名(弱密碼)登入
+SUSPICIOUS-ACTIVITY OUTBOUND EMAIL:
+- 疑似對外發送社交郵件
+BRUTEFORCE-SSH Connection Attempt:
+- SSH.Connection.Brute.Force
+SOCIAL-ENGINEERING EMAIL ATTACK:
+- 人員疑似遭受社交工程郵件攻擊
+VULNERABILITY-ADOBE Adobe ColdFusion Attack:
+- 疑似遭受AdobeColdFusion攻擊
+WEB-MISC HACKING ATTEMPT:
+- 網站遭駭客入侵恐淪為網頁掛馬或釣魚網站
+- 網站遭不明駭客駭侵並植入國外販售機票網頁恐衍生危安顧慮
+ATTACK-OTHER YILAN-BLOG-EDUCATION_PLATFORM_HACK:
+- 下轄宜蘭縣部落格教育平台網站遭駭客攻擊情形
+VULNERABILITY-WEB-REDIRECT:
+- 轄網站存在轉址導向安全性疑慮
+MALICIOUS-HTTP URI REQUESTS:
+- Malicious.HTTP.URI.Requests
+BRUTEFORCE-MISC MS.RDP.Connection:
+- MS.RDP.Connection.Brute.Force
+WEB-ATTACK HACKING REPLACE:
+- 網段網頁遭置換
+VULNERABILITY-IDOR INSECURE_DIRECT_OBJECT_REFERENCES:
+- 網站存在不安全的直接存取物件(InsecureDirectObjectReferences,IDOR)漏洞
+MALWARE-SPAM GARBAGE_NOTIF:
+- 資訊設備發送垃圾郵件通知
+VULNERABILITY-WEB Arbitrary File Upload and XSS:
+- 存在任意檔案上傳（ArbitraryFileUpload）及XSS漏洞
+VULNERABILITY-WEB ReflectedCrossSiteScripting:
+- 網頁程式存在反射型跨站腳本攻擊(ReflectedCross-SiteScripting)漏洞
+SERVER-OTHER Microsoft Windows DNS Server Remote Integer Overflow Attempt:
+- 主機進行提升權限攻擊(SERVER-OTHERMicrosoftWindowsDNSserverremoteintegeroverflowattempt)
+UNAUTHORIZED-ACCESS DEVICE STATUS VIEW:
+- 未設置權限可直接查看設備狀態請盡快限制此設備僅供校園內IP存取使用
+MALICIOUS-COMMAND Telnet connection to malicious IP:
+- 主機疑似連線至惡意中繼站(NASOC-RuleBLACKLISTconnectiontomaliciousIP)
+VULNERABILITY-DNS BUFFER OVERFLOW:
+- miscDNS.Server.Label.Buffer.Overflow
+DESTINATION-ATTACK NAS_DEVICE:
+- NAS設備疑似對外進行攻擊
+MALWARE-TROJAN Suspected infection of Trojan on information device:
+- 資訊設備疑似感染特洛伊木馬
+C&C_SERVER POTENTIAL_COMPROMISE:
+- 疑似遭利用成為(C&CServer)
+VULNERABILITY-MISC 1433PORT EXPOSED:
+- 資訊設備1433PORT公開網路中存在資安疑慮
+INTRUSION-ATTEMPT NETWORK DEVICE COMPROMISE:
+- 網段發現疑似遭駭侵網通設備
+VULNERABILITY-OTHER XML SERVICE INFORMATION DISCLOSURE:
+- 網頁XMLWeb服務頁面疑似資訊洩漏可能遭駭客存取
+INTRUSION-ATTACK HACKER COMPROMISE:
+- 設備遭不明駭客組織駭侵
+MALWARE-BOT Suspected Bot Infection:
+- )疑似遭受受殭屍(Bot)惡意程式感染
+DATA-LEAKAGE WEB:
+- 網頁疑似資訊洩漏
+VULNERABILITY-OTHER MITM_ALERT:
+- IP疑似連線中繼站請儘速通知使用單位與協處漏洞修補事宜
+MALWARE-CNC POSSIBLE HOST INFECTION - EXCESSIVE DNS QUERIES:
+- 主機疑似進行惡意程式連線(MALWARE-CNCPossiblehostinfection-excessiveDNSqueriesfor.cn)
+BRUTEFORCE-ATTACK SUSPECTED:
+- 疑似對外進行Bruteforce
+INTRUSION-ATTEMPT DATABASE COMPROMISE:
+- 主機網站資料庫疑似遭入侵
+SERVER-OTHER RDP BRUTE FORCE ATTEMPT:
+- 主機嘗試密碼暴力破解(SERVER-OTHERRemoteDesktopProtocolbruteforceattempt)
+DATA-EXFILTRATION INFORMATION DISCLOSURE:
+- 資訊設備洩漏
+VULNERABILITY-OTHER GEOVISION_CAMERA:
+- 使用Geovision廠牌監視器相關設備管理介面公開於網際網路且疑似存在高風險弱點
+MALWARE-CLOUD ACCOUNT FILE STORAGE:
+- 帳號雲端空間遭放置惡意檔案
+VULNERABILITY-OTHER HIKVISION_IP_CAMERA_IOT_DEVICES:
+- )HikvisionIPCameraChineseBrandIoTDevices
+VULNERABILITY-OTHER THREAT_MONITORING:
+- 提供聯防監控威脅來源
+VULNERABILITY-OTHER FOREIGN_ADVERTISEMENT:
+- 遭植入國外販售藥物廣告文字與連結恐衍生相關危安顧慮
+MALWARE-OTHER Malware Distribution Site:
+- 資訊設備遭置放惡意程式疑似成為惡意程式下載站
+MALWARE-CNC Win.Trojan.Ursnif variant outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Ursnifvariantoutboundconnection)
+VULNERABILITY-OTHER ARBITRARY FILE UPLOAD AND STORED CROSS-SITE SCRIPTING:
+- 存在任意檔案上傳(ArbitraryFileUpload)與預存式跨站腳本攻擊（StoredCross-SiteScripting）漏洞
+VULNERABILITY-PRTG重大風險漏洞:
+- IPPaesslerPRTG產品存在重大風險漏洞
+VULNERABILITY-EMAIL ROUNDCUBE:
+- 使用Roundcube郵件伺服器疑似存在高危風險漏洞
+WEB-ATTACK UNKNOWN:
+- 網頁疑遭駭
+VULNERABILITY-OTHER XIAOMI WIRELESS ROUTER IoT DEVICES:
+- )XiaomiWirelessRouterChineseBrandIoTDevices
+VULNERABILITY-OTHER RELATED_CONFIGURATION:
+- 相關設定
+MALWARE-CNC Embedded Exploit Hoaxcalls Variant Outbound Connection:
+- 主機進行惡意程式連線(MALWARE-CNCEmbedded.Exploit.Hoaxcallsvariantoutboundconnection)
+MALWARE-CNC Win.Trojan.Mikcervariant outbound connection:
+- 主機進行惡意程式連線(MALWARE-CNCWin.Trojan.Mikcervariantoutboundconnection)
+WEB-ATTACK SITE DEFACEMENT:
+- 網站首頁遭不明駭客入侵致網站功能癱瘓
+BACKDOOR-OTHER ALFA.TEaM Web Shell:
+- backdoorALFA.TEaM.Web.Shell
+SUSPICIOUS-SCAN POTENTIAL SSH SCAN:
+- 疑似PotentialSSHScan
+WEB-ATTACK ZBAM HACK MODIFICATION:
+- 設備遭駭客ZBAM駭侵並修改網頁main.html
+VULNERABILITY-WATCHGUARD HIGH RISK:
+- 使用WatchGuard產品疑似存在重大風險漏洞
+BRUTEFORCE-ATTACK SUSPECTED SSH CONNECTION:
+- 疑似對外進行SSH.Connection.Brute.Force攻擊
+VULNERABILITY-DLINK HIGH RISK:
+- 使用D-Link設備疑似存在高風險漏洞
+BRUTEFORCE-RDP SUSPECTED ATTACK:
+- 疑似遭RDP暴力攻擊入侵
+VULNERABILITY-WATCHGUARD FIREWARE HIGH RISK:
+- 使用WatchGuardFireware資訊設備存在高風險漏洞請盡速修補
+VULNERABILITY-EXPLOITABLE SECURITY VULNERABILITY:
+- 資訊設備疑似存在可被利用漏洞
+VULNERABILITY-IOT TOTOLINK HIGH RISK:
+- 單位使用TOTOLINK網通設備存在高風險漏洞
+MALWARE-OTHER Suspected Ad Injection on Website:
+- 網站疑似遭植入入廣告連結
+SUSPICIOUS-CONNECTION OUTBOUND ABNORMAL BEHAVIOR:
+- 對外有異常連線行為
+VULNERABILITY-FORTINET CVE-2017-14186 CVE-2018-13380:
+- 使用網段發現Fortinet網通設備存在漏洞(CVE-2017-14186、CVE-2018-13380)
+VULNERABILITY-DOMAIN HIGH RISK:
+- 網域疑似存在高風險漏洞
+VULNERABILITY-OTHER SUSPECTED RISKY PACKAGE:
+- 疑似引用存在風險套件
+VULNERABILITY-FORTINET CVE-2022-40684:
+- 使用網段發現Fortinet網通設備存在漏洞(CVE-2022-40684)
+MALWARE-LINUX OpenSSH Malware Infection Detected:
+- 疑似受到LinuxOpenSSHmalware感染
+MALICIOUS-REMOTE ACCESS MS.RDP.Connection.Brute.Force ATTEMPT:
+- 疑似對外進行MS.RDP.Connection.Brute.Force攻擊
+VULNERABILITY-FORTINET CVE-2018-13380:
+- 使用網段發現Fortinet網通設備存在漏洞(CVE-2018-13380)
+VULNERABILITY-CLASSIFIED NATIONAL OCEAN PARK BIOMUSEUM:
+- 國立海洋生物博物館資訊設備疑似存在可被利用漏洞

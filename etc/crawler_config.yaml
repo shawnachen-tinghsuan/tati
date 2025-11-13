@@ -1,0 +1,9 @@
+strategy:
+  current_exponential: 6
+  exponential_base: 2
+  incremental_base: 50
+urls:
+  cve_base_url: https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=
+  epss_base_url: https://api.first.org/data/v1/epss?cve=
+  fortinet_base_url: https://www.fortiguard.com/encyclopedia
+  snort_base_url: https://www.snort.org/rule-docs/1-{id}

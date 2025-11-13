@@ -1,0 +1,20 @@
+## 泛用型錯誤訊息
+generic_error: "發生預料之外的錯誤，錯誤訊息：{0}"
+generic_error_no_traceback: "發生預料之外的錯誤，請查看日誌檔案。"
+generic_error_fetch: "下載資料時發生錯誤，請查看日誌檔案。"
+generic_error_insert: "插入資料時發生錯誤，請查看日誌檔案。"
+no_key: "設定檔中缺乏以下欄位，錯誤訊息：{0}"
+
+## Database.py
+# 資料庫連線相關
+no_driver: "無法取得資料庫驅動，請確認有安裝 Python 資料庫驅動。"
+connection_check: "連線到資料庫時發生錯誤，請檢查你的資料庫登入資訊。"
+generic_database_error: "遇到資料庫相關的錯誤，錯誤原因：{0}"
+connected: "已經連接到目標資料庫。"
+# sql查詢相關
+query_timeout: "查詢逾時，請嘗試重新連接資料庫。錯誤原因：{0}"
+operation_error: "資料庫操作錯誤，請檢查您的 SQL 語句。錯誤原因：{0}"
+commit_failed: "commit 資料庫失敗。"
+rollback_failed: "rollback 資料庫失敗。"
+session_close_failed: "關閉資料庫連線會話失敗，請重新連線。"
+rule_type_error: "IDS規則類型錯誤，請輸入正確的 IDS 規則類型(ann/fortinet/snort)。"
